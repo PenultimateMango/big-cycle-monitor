@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-11-09T06:25:48Z",
+  "as_of": "2026-11-16T06:29:31Z",
   "country": "US",
   "composite": 4.609,
   "band": [
-    3.941,
+    3.942,
     5.276
   ],
   "widening_pct": 37.8,
   "gauges": {
     "internal_order": 4.929,
-    "debt_money": 4.522,
+    "debt_money": 4.523,
     "external_order": 4.217
   },
   "sigmas": {
@@ -18,19 +18,19 @@
     "external_order": 0.55
   },
   "readings": {
-    "political_polarization": 0.9,
-    "rival_power_gap": 0.12,
     "military_war": 0.35,
     "five_wars_composite": 0.63,
     "reserve_currency_share": 57.0,
     "trade_war": 0.7,
-    "geopolitical_war": 0.7,
-    "gov_debt_gdp": 121.1877,
-    "bloc_alignment": 0.6,
     "capital_war": 0.6,
     "policy_room": 3.88,
-    "cb_balance_sheet_gdp": 20.4427,
+    "cb_balance_sheet_gdp": 20.4752,
+    "geopolitical_war": 0.7,
+    "gov_debt_gdp": 121.1877,
     "unrest_events": 84.157,
+    "bloc_alignment": 0.6,
+    "political_polarization": 0.9,
+    "rival_power_gap": 0.12,
     "institutional_trust": 20.0,
     "media_trust": 28.0,
     "populist_vote_share": 35.0,
