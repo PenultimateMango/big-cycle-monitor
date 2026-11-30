@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-23T06:26:41Z",
+  "as_of": "2026-11-30T06:26:47Z",
   "country": "US",
   "composite": 4.597,
   "band": [
@@ -9,16 +9,15 @@
   "widening_pct": 37.9,
   "gauges": {
     "internal_order": 4.901,
-    "debt_money": 4.522,
+    "debt_money": 4.521,
     "external_order": 4.217
   },
   "sigmas": {
     "internal_order": 0.78,
-    "debt_money": 0.954,
+    "debt_money": 0.955,
     "external_order": 0.55
   },
   "readings": {
-    "cb_balance_sheet_gdp": 20.4224,
     "institutional_trust": 20.0,
     "media_trust": 28.0,
     "populist_vote_share": 35.0,
@@ -27,20 +26,21 @@
     "trade_war": 0.7,
     "geopolitical_war": 0.7,
     "gov_debt_gdp": 121.1877,
-    "unrest_events": 79.78,
     "bloc_alignment": 0.6,
     "capital_war": 0.6,
     "policy_room": 3.88,
+    "cb_balance_sheet_gdp": 20.3654,
+    "unrest_events": 79.78,
+    "income_gini": 0.418,
+    "interest_pct_revenue": 34.6074,
+    "top1_wealth_share": 32.5,
+    "total_nonfin_debt_gdp": 255.0,
+    "political_polarization": 0.9,
+    "rival_power_gap": 0.12,
     "military_war": 0.35,
     "technology_war": 0.8,
     "conflict_intensity": 73.862,
     "foreign_treasury_share": 29.5059,
-    "military_balance": 35.156,
-    "income_gini": 0.418,
-    "interest_pct_revenue": 34.8411,
-    "top1_wealth_share": 32.5,
-    "total_nonfin_debt_gdp": 255.0,
-    "political_polarization": 0.9,
-    "rival_power_gap": 0.12
+    "military_balance": 35.156
   }
 }
